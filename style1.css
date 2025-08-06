@@ -1,0 +1,38 @@
+.outer{
+    height: 50px;width: 100%;background-color: rgb(15, 196, 196);
+    
+}
+
+ul{
+    text-decoration: none;float: left;margin-left: 28px;margin-top: 4px;margin-bottom: 0px;width: 100px;
+    text-align: center;padding: 1%; 
+
+}
+
+
+a{
+    text-decoration: none;color: black;
+    
+}
+
+li{
+    
+    padding-top: 20px;
+    padding-bottom: 10px;
+    list-style-type: none;
+    background-color: rgb(15, 196, 196);
+    display: none;
+    width: 150px;
+    border-radius: 8px;
+   
+}
+ul:hover>a{
+    text-decoration: underline;
+}
+ul:hover li{
+    display: block;
+}
+
+li:hover{
+    text-decoration: underline;
+}
